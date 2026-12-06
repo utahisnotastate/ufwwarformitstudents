@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.11
+sympy>=1.12
+pyserial>=3.5
+fastapi>=0.110
+uvicorn>=0.27
+# Optional: TensorFlow only for vacuum_solver lore demo
+# tensorflow>=2.15

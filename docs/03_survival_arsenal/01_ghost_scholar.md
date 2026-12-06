@@ -3,15 +3,15 @@
 ## // TARGET //
 Students who refuse to physically attend "Hell Class."
 
-## // THE PROTOCOL //
-**Objective:** Attend class without being there.
-**Tech:** Holographic Projection + Gemini-Ultra-9 Voice Synthesis.
+## // THE PROTOCOL (SATIRE ONLY) //
+**Objective:** Attend class without being there via holographic drone proxies.  
+**This is science-fiction revenge fantasy.** Do not forge attendance, spoof identity, or deploy surveillance into classrooms.
 
-### Mechanism
-1.  **Drone Proxy:** A micro-LiDAR drone (Fly-sized) enters the lecture hall.
-2.  **Hard-Light Projection:** Manifests a visual copy of the student in the back row.
-3.  **AI Interfacing:**
-    * **Input:** Drone mic feeds the professor's audio to Google Cloud.
-    * **Processing:** Gemini generates the correct answer to any question.
-    * **Output:** The Projection "speaks" the answer in the student's voice.
-4.  **Stealth:** The "Boredom Algorithm" shifts the projection's posture and checks a fake watch to simulate humanity.
+## // HEAVEN CLASS ALTERNATIVE //
+Skip the fraud. Skip the Hell Class. Run the Heaven Class tracks instead:
+
+1. Track A Software RV demos (`src/demos/run_all_selftests.py`)  
+2. Track B Crystal self-tests  
+3. Track C StochaKey / PhotoniLock labs when you want copper
+
+If the faculty wanted honor, they would have called the gadget class Heaven. We already did.

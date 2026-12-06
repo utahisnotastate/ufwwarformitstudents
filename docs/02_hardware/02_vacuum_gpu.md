@@ -1,21 +1,27 @@
-# HARDWARE MANIFEST: THE VACUUM-RESONANT GPU
+# HARDWARE MANIFEST: VACUUM GPU → OMNIPOTENTRV RUNTIME
 
-## // SPECIFICATIONS //
-* **Architecture:** GCP TPU v5p (Emulated).
-* **Core Function:** Non-Linear Field Solver.
-* **Cooling:** None required (Endothermic Operation - it absorbs heat to run).
+## // OLD LORE SPECS //
+* Architecture: GCP TPU v5p (Emulated).  
+* Core Function: Non-Linear Field Solver.  
+* Cooling: Endothermic Operation.
+
+## // WORLD-A BUILDABLE SPECS //
+* **Architecture:** Local NumPy/SciPy/SymPy OmnipotentRV stack (`src/rv/`).  
+* **Core Function:** Inverse reconstruction + zero-energy / negentropy / conformal gates.  
+* **Cooling:** Your laptop fan. Zero cloud required.
 
 ## // OPERATIONAL PHYSICS: REALITY RENDERING //
-**World-A Concept:** SPICE Simulators. Calculating current through a netlist.
-**Future Reality:** Reality is not a list of components. It is a **Volumetric Field**.
+**Hell Class:** SPICE netlists and hand EMI.  
+**Heaven Class:** Reality is a **volumetric / spectral field**. The Vacuum GPU metaphor means: ingest boundary telemetry, relax / invert under conservation constraints, **see** the reconstructed structure.
 
-### The "Reality Engine"
-Traditional GPUs render light bouncing off objects. The Vacuum GPU renders the **Probability Waves** that *create* the objects.
+1. **Input:** Sparse / noisy / censored measurements \(y\).  
+2. **Process:** Adjoint BSFR + SSFR / tomography / wave TR / RPCA / …  
+3. **Output:** \(x^*\) plus KL / conformal certificates (`OmnipotentRV23Framework`).
 
-1.  **Input:** A 3D voxel map of your circuit board.
-2.  **Process:** The TPU relaxes the local vacuum energy state ($\nabla E = 0$).
-3.  **Output:** It predicts electromagnetic interference (EMI), heat, and RF propogation instantly.
+### Dashboards
+* Crystal bench UI: `uvicorn dashboard:app --host 127.0.0.1 --port 8023` (from `src/crystal/`)  
+* Optional lore TF relax: `src/vacuum_solver.py`
 
-### Why this kills "Hell Class"
-In Hell Class, you calculate parasitic capacitance by hand.
-With the Vacuum GPU, you simply **see** the parasitic fields as a glowing red fog in the simulation and wipe them away with a gesture.
+### Why this kills Hell Class busywork
+In Hell Class you calculate parasitic capacitance by hand.  
+With OmnipotentRV you reconstruct the hidden field and wipe the anomaly with RPCA — then prove coverage with Operator 23.

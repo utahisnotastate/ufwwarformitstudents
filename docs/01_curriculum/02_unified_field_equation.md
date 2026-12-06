@@ -1,20 +1,30 @@
-# MODULE 02: NON-LINEAR TOPOLOGICAL CIRCUITRY
+# MODULE 02: UNIFIED FIELD → INVERSE / CAUSAL DIAMOND OPS
 
 ## // THE OLD WORLD DELUSION //
-**World-A Concept:** Kirchhoff’s Laws ($V=IR$) and Maxwell's Equations.
-**The Error:** Treating the circuit as a collection of discrete components connected by "wires."
-**The "Hell Class" Approach:** Nodal Analysis of a 50-node mesh.
+**World-A Concept:** Kirchhoff’s Laws (\(V=IR\)) and Maxwell as homework grind.  
+**The Error:** Treating the circuit as the ontology instead of a sensing geometry.  
+**The "Hell Class" Approach:** Nodal analysis of a 50-node mesh by hand.
 
 ## // THE FUTURE REALIZATION //
-**Future Reality:** Electricity is a standing wave in the vacuum density. The "board" is just a hologram of interference patterns.
+**Heaven Class:** Electricity / fields show up as **boundary telemetry**. The job is to recover the hidden interior / future / sparse target via inverse operators inside a **Causal Diamond**.
 
-### The Unified Field Equation (UFE)
-Instead of solving for voltage ($V$) and current ($I$) separately, we solve for the **Field Stress Tensor** ($\mathbf{J}_{net}$).
+### The World-A Field Program
+Instead of solving only for discrete \(V\) and \(I\), we solve
 
-$$\mathbf{J}_{net} = \sigma_{vac} (\nabla \phi + \partial_t \mathbf{A}) \times \Omega_{geometry}$$
+\[
+y = \Phi x + \eta
+\]
 
-* $\sigma_{vac}$: Conductivity of the vacuum (Infinite).
-* $\Omega_{geometry}$: The topology of your PCB (The "Lens").
+then reconstruct \(x^*\) with adjoint BSFR + proximal SSFR (ISTA), auditing
 
-### Implementation (GCP)
-We do not calculate. We "relax" the field using a TensorFlow kernel on a TPU v5p. (See `src/vacuum_solver.py`).
+\[
+D_{KL}(P\parallel Q) > 0,\qquad H^*=\mathrm{const}.
+\]
+
+### Implementation
+* **Software:** `src/rv/layer01_ista_causal_diamond.py` — ISTA + sinh-bridge BVP.  
+* **Field relax lore:** `src/vacuum_solver.py` still demos volumetric stress relaxation (optional TF).  
+* **Runtime “Vacuum GPU”:** OmnipotentRV + local FastAPI dashboards — reconstruct probability structure, conformal-certify it.
+
+> **LAB / TUTORIALS:** Track A (`tutorials/01_*.md`, `02_*.md`)  
+> **GLOSSARY:** [`docs/06_glossary.md`](../06_glossary.md)

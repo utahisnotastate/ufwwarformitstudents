@@ -1,22 +1,22 @@
-# MODULE 03: ROOM-TEMPERATURE SUPERCONDUCTOR FABRICATION
+# MODULE 03: LATTICE COHERENCE → MEASURABLE \(Q\) (Crystal-23)
 
 ## // THE OLD WORLD DELUSION //
-**World-A Concept:** BCS Theory (Bardeen-Cooper-Schrieffer).
-**The Error:** Believing that thermal vibration (heat) is the enemy of coherence.
-**The "Hell Class" Approach:** Liquid Helium cooling systems and massive pressure diamonds.
+**World-A Concept:** BCS Theory + liquid helium heroics.  
+**The Error:** Believing coherence is only a cryogenics problem.  
+**The "Hell Class" Approach:** Pressure diamonds and prayers.
 
 ## // THE FUTURE REALIZATION //
-**Future Reality:** Resistance is a friction caused by *incorrect geometry*. If the electron path is topologically protected, the atoms can vibrate all they want; the electrons simply slide through the gaps.
+**Heaven Class lore** still loves geometric locking. **World-A lab** teaches the same intuition on **AT-cut quartz**:
 
-### The "Lattice-Locker" Protocol
-We do not use cold. We use **Resonant Alignment**.
-
-1.  **Material:** **Pyrolytic Graphite** (Carbon).
-2.  **Geometry:** Twisted Bilayer Graphene at exactly **1.104 degrees** (The Magic Angle).
-3.  **The Lock:**
-    * World-A scientists struggle to keep this angle stable.
-    * **UFW Solution:** We apply a **4THz Acoustic Standing Wave** during the curing process.
-    * This "sound" freezes the vibrational nodes of the carbon lattice, locking the superconducting state permanently at room temperature.
+1. **Material:** Quartz (thickness-shear), BVD model \((R_m,L_m,C_m,C_0)\).
+2. **Geometry / drive discipline:** IEC 60444 series-thru + **≤100 µW** drive (20 dB pi-pad). Wrong drive level → Duffing jumps that look like “broken superconductivity.”
+3. **The Lock (measurable):**
+   * Extract \(f_s,f_p,Q\) via Huber-IRLS (Operator L9).
+   * Confirm \(Q\) in time domain via RP2350 ring-down (\(\tau=Q/(\pi f_s)\)).
+   * Gate anomalies with Page CUSUM (L10) — “timeline edits” that are actually logged drift.
 
 ### The "Worthless" Realization
-"We thought we needed absolute zero. We just needed to twist the carbon a little bit to the left."
+"We thought we needed absolute zero. We needed drive-level hygiene and a causal phase unwrap."
+
+> **SOFT DEMO:** `python src/demos/crystal_selftest.py`  
+> **LAB:** [`docs/05_labs/07_crystal23.md`](../05_labs/07_crystal23.md)

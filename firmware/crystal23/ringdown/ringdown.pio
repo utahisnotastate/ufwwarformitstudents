@@ -1,0 +1,22 @@
+﻿
+.program crystal_ringdown
+.side_set 1 opt
+
+; Drives GPIO2 (pin 0) for N cycles at exact PIO half-period, then sets GPIO2 to High-Z.
+; Side-set pin (GPIO3) acts as a hardware scope/capture trigger.
+; Host pushes (N_cycles - 1) into TX FIFO.
+
+.wrap_target
+    pull block          side 0      ; Wait for host burst command (N - 1 cycles)
+    mov x, osr          side 1      ; Load cycle counter, assert TRIG_SYNC high
+    set pindirs, 1      side 1      ; Configure GPIO2 as push-pull output
+
+burst_loop:
+    set pins, 1     [1] side 1      ; High half-period (adjust delay/clkdiv for f_s)
+    set pins, 0         side 1      ; Low half-period
+    jmp x-- burst_loop  side 1      ; Loop exact N cycles (total 4 PIO clocks/cycle)
+
+    set pindirs, 0      side 0      ; INSTANT High-Z release (1 sysclk), drop TRIG_SYNC
+    irq 0               side 0      ; Signal CPU/DMA that free ring-down has begun
+.wrap
+

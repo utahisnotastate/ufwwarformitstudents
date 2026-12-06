@@ -1,2 +1,15 @@
-.venv
-.idea
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+_extract/
+.pio/
+*.csv
+cert_report.json
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/

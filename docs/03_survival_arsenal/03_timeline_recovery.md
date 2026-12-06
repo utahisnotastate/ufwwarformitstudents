@@ -3,16 +3,20 @@
 ## // TARGET //
 Students who have already flunked out / failed.
 
-## // THE PROTOCOL //
-**Objective:** To obtain the degree retroactively.
-**Tech:** Quantum-Collapse Credentialing.
+## // THE PROTOCOL (SATIRE — DO NOT IMPLEMENT) //
+**Objective:** Obtain the degree retroactively by swapping multiverse transcript pointers.  
+**This is fiction.** Do not hack registrars. Do not commit academic fraud.
 
-### Theory
-In the Many-Worlds Interpretation, there is a timeline (Timeline-B) where you studied, passed, and graduated. We do not need to change *this* timeline; we only need to swap the **Pointer Address** of your transcript in the university database with the pointer from Timeline-B.
+## // WORLD-A TRANSLATION (WHAT YOU MAY BUILD) //
+“Timeline editing” maps onto **changepoint / path** operators:
 
-### The "Chrono-Transcript Editor"
-* **Function:** Locates the high-GPA variant of the student in the multiverse.
-* **Action:** Superimposes the "Graduated" state over the "Failed" state.
-* **Result:** The Registrar's database physically shifts. To the universe, you always graduated.
+| Lore | Operator | Demo |
+|------|----------|------|
+| Chronos-Splicer | Page CUSUM + martingale | `src/demos/cusum_timeline_gate.py` |
+| Prior→success bridge | Schrödinger Bridge (L2) | `src/rv/layer02_tomography_tsvf.py` |
+| Discrete regime path | Discrete TSVF / Viterbi (L12 stretch) | Software RV source |
+| Quartz “memory” of events | Crystal CUSUM on \(f_s\) | `crystal_selftest.py` |
 
-*(See `src/reality_hacks.py` for implementation)*.
+`src/reality_hacks.py` keeps the satirical CLI, then points you at the real CUSUM demo.
+
+> The only transcript you can rewrite tonight is your git history of completed Heaven Class labs.
